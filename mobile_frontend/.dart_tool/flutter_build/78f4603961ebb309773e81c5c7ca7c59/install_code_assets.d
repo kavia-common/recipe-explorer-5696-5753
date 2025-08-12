@@ -1,0 +1,1 @@
+ /home/kavia/workspace/code-generation/recipe-explorer-5696-5753/mobile_frontend/.dart_tool/flutter_build/78f4603961ebb309773e81c5c7ca7c59/native_assets.json: 
